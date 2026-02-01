@@ -30,6 +30,7 @@ The app fetches real-time weather data from the **OpenWeather API** and displays
 
 ## 📂 Project Structure
 
+```js
 weather-app/
 │
 ├── index.html
@@ -39,7 +40,7 @@ weather-app/
 ├── .gitignore
 └── README.md
 
-
+```
 ---
 
 ## 🔑 API Key Setup 
@@ -66,8 +67,8 @@ For real-world applications, API requests should be handled via a backend or env
 
 ### 📸 Preview
 <p align="center">
-    <img src="assets/image1.png" alt="Notes UI Preview" width="800"/>
-    <img src="assets/iamge2.png" alt="Notes UI Preview" width="800"/>
+    <img src="assets/image1.png" alt="UI Preview" width="400" height="200"/>
+    <img src="assets/iamge2.png" alt="UI Preview" width="400" height="200"/>
 </p>
 
 ### 📌 Learning Outcomes
